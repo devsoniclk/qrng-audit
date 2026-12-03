@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qrng-audit"
+version = "0.1.0"
+description = "Health tests and min-entropy estimates for quantum random number generators"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+qrng-audit = "qrng_audit.cli:main"
+
+[tool.setuptools]
+packages = ["qrng_audit"]
